@@ -365,7 +365,7 @@
       "title": "Device mode",
       "markdown_url": "https://manual.mikrotik.com/docs/system-information-and-utilities/device-mode.md",
       "path": "docs/system-information-and-utilities/device-mode.md",
-      "sha256": "3b351915bb44771abfb7d7427d11bb385d60874c495b85d3957c2d07989162de"
+      "sha256": "5025efec84748392fe707a4556350835021aeaffe66b1e762cc8d7002a1bb92c"
     },
     "https://manual.mikrotik.com/docs/system-information-and-utilities/e-mail.md": {
       "title": "Email",
@@ -1019,7 +1019,7 @@
       "title": "Bridging and Switching",
       "markdown_url": "https://manual.mikrotik.com/docs/bridging-and-switching.md",
       "path": "docs/bridging-and-switching.md",
-      "sha256": "28d96b96a6c2accea5cdb143570835e8d881aaa8bdd7c88b509a7fbab79d61be"
+      "sha256": "ab2c2a49e66904c819e511826b157cb055034df18a1c83b8d7873dad0e31ca7a"
     },
     "https://manual.mikrotik.com/docs/bridging-and-switching/marvell-prestera-switch-chip-features.md": {
       "title": "Marvell Prestera switch chip features",
@@ -1955,7 +1955,7 @@
       "title": "Multi-chassis Link Aggregation Group",
       "markdown_url": "https://manual.mikrotik.com/docs/high-availability-solutions/multi-chassis-link-aggregation-group.md",
       "path": "docs/high-availability-solutions/multi-chassis-link-aggregation-group.md",
-      "sha256": "400c996b56aa0b7575f66e2db9dc427e097e962bc64120beea283c895364403b"
+      "sha256": "35232fb15874ba8572334a6bf735857cedf5d2c76d783b3dfe89139352bdb9e7"
     },
     "https://manual.mikrotik.com/docs/high-availability-solutions/user-guides/bonding-examples.md": {
       "title": "Bonding Examples",
@@ -3473,7 +3473,7 @@
       "title": "/interface/bridge",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/interface/bridge.md",
       "path": "docs/cli-reference/interface/bridge.md",
-      "sha256": "7e74d402bff5cc4f6ccb6e184f9ea3ff24b13884f924be14aa40734dfcfa53ad"
+      "sha256": "9c1a69716103be99cb4315329bdc019cce66531836d57411729909f043138287"
     },
     "https://manual.mikrotik.com/docs/cli-reference/interface/bridge/calea.md": {
       "title": "/interface/bridge/calea",

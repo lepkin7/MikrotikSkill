@@ -3,7 +3,7 @@
 Source: https://manual.mikrotik.com/llms.txt
 Index SHA-256: `24a3215a1df38f24b048abf9fae5522ea37f493e03fa6320a42cca5eed9fd521`
 Pages in current index: 1913
-Pages changed/written: 481
+Pages changed/written: 4
 Pages removed: 0
 Pages failed: 0
 
@@ -16,7 +16,7 @@ Pages failed: 0
 - [RADIUS](docs/authentication-authorization-accounting/radius.md) `82e9c4796c7c`
 - [User Manager](docs/authentication-authorization-accounting/user-manager.md) `4c8af60f8409`
 - [User](docs/authentication-authorization-accounting/user.md) `a654c7193269`
-- [Bridging and Switching](docs/bridging-and-switching.md) `28d96b96a6c2`
+- [Bridging and Switching](docs/bridging-and-switching.md) `ab2c2a49e669`
 - [L3 Hardware Offloading](docs/bridging-and-switching/l3-hardware-offloading.md) `1a5d93282484`
 - [MACsec](docs/bridging-and-switching/macsec.md) `c6280a2c6547`
 - [MACVLAN](docs/bridging-and-switching/macvlan.md) `38c2b8aa3690`
@@ -225,7 +225,7 @@ Pages failed: 0
 - [/interface/bonding](docs/cli-reference/interface/bonding.md) `6776432ac8a8`
 - [/interface/bonding/monitor-slaves](docs/cli-reference/interface/bonding/monitor-slaves.md) `9ec8962033f3`
 - [/interface/bonding/monitor](docs/cli-reference/interface/bonding/monitor.md) `90a842e2f15d`
-- [/interface/bridge](docs/cli-reference/interface/bridge.md) `7e74d402bff5`
+- [/interface/bridge](docs/cli-reference/interface/bridge.md) `9c1a69716103`
 - [/interface/bridge/calea](docs/cli-reference/interface/bridge/calea.md) `690afd5316d1`
 - [/interface/bridge/calea/reset-counters-all](docs/cli-reference/interface/bridge/calea/reset-counters-all.md) `6a246b19e505`
 - [/interface/bridge/calea/reset-counters](docs/cli-reference/interface/bridge/calea/reset-counters.md) `6bfdd8a9ee4e`
@@ -1300,7 +1300,7 @@ Pages failed: 0
 - [Load Balancing](docs/high-availability-solutions/load-balancing.md) `ec663d60bea8`
 - [Failover (WAN Backup)](docs/high-availability-solutions/load-balancing/failover-wan-backup.md) `9057c8c179ca`
 - [Per connection classifier](docs/high-availability-solutions/load-balancing/per-connection-classifier.md) `733f7e514666`
-- [Multi-chassis Link Aggregation Group](docs/high-availability-solutions/multi-chassis-link-aggregation-group.md) `400c996b56aa`
+- [Multi-chassis Link Aggregation Group](docs/high-availability-solutions/multi-chassis-link-aggregation-group.md) `35232fb15874`
 - [Bonding Examples](docs/high-availability-solutions/user-guides/bonding-examples.md) `5faeee2dfd28`
 - [VRRP Configuration Examples](docs/high-availability-solutions/user-guides/vrrp-configuration-examples.md) `114b4285b6d2`
 - [VRRP](docs/high-availability-solutions/vrrp.md) `da444231a3ee`
@@ -1401,7 +1401,7 @@ Pages failed: 0
 - [Tmpfs](docs/storage/tmpfs.md) `82086a172b44`
 - [System Information and Utilities](docs/system-information-and-utilities.md) `caef2ea86a02`
 - [Clock](docs/system-information-and-utilities/clock.md) `42070b7cc22c`
-- [Device mode](docs/system-information-and-utilities/device-mode.md) `3b351915bb44`
+- [Device mode](docs/system-information-and-utilities/device-mode.md) `5025efec8474`
 - [Email](docs/system-information-and-utilities/e-mail.md) `0d33d9ac6a50`
 - [Fetch](docs/system-information-and-utilities/fetch.md) `51a64c11acbd`
 - [Files](docs/system-information-and-utilities/files.md) `bd7391189167`
