@@ -159,7 +159,7 @@ Every line that begins with a symbol `#` is instructional and it describes the p
 :local freeMemory [/system resource get free-memory]
 :local usedMemory ([/system resource get total-memory] - $freeMemory)
 :local rosVersion [/system package get value-name=version \
-В  В  [/system package find where name ~ "^routeros"]]
+혻 혻 [/system package find where name ~ "^routeros"]]
 :local model [/system routerboard get value-name=model]
 :local serialNumber [/system routerboard get value-name=serial-number]
 ## Health is a bit iffy since '/system health' does not have 'find' in ROS6
@@ -167,25 +167,25 @@ Every line that begins with a symbol `#` is instructional and it describes the p
 :local supplyVoltage 0
 :local boardTemp 0
 :foreach entry in=$health do={
-В  В  :if ($entry->"name" = "voltage") do={:set $supplyVoltage ($entry->"value")}
-В  В  :if ($entry->"name" = "board-temperature1") do={:set $boardTemp ($entry->"value")}
+혻 혻 :if ($entry->"name" = "voltage") do={:set $supplyVoltage ($entry->"value")}
+혻 혻 :if ($entry->"name" = "board-temperature1") do={:set $boardTemp ($entry->"value")}
 }
 
 ################################## Bluetooth ##################################
 :put ("[*] Gathering Bluetooth info...")
 :global btOldestAdvertisementTimestamp
 :if ([:typeof $btOldestAdvertisementTimestamp] = "nothing") do={
-В  В  # First time this script has been run since booting, need to initialize
-В  В  # persistent variables
-В  В  :set $btOldestAdvertisementTimestamp 0
+혻 혻 # First time this script has been run since booting, need to initialize
+혻 혻 # persistent variables
+혻 혻 :set $btOldestAdvertisementTimestamp 0
 }
 :local btProcessingStart [/system clock get time]
 :local advertisements [/iot bluetooth scanners advertisements print detail \
-В  В  as-value where \
-В  В  В  В  epoch > $btOldestAdvertisementTimestamp and \
-В  В  В  В  address ~ $addressRegex and \
-В  В  В  В  data ~ $advertisingDataRegex and \
-В  В  В  В  rssi > $rssiThreshold
+혻 혻 as-value where \
+혻 혻 혻 혻 epoch > $btOldestAdvertisementTimestamp and \
+혻 혻 혻 혻 address ~ $addressRegex and \
+혻 혻 혻 혻 data ~ $advertisingDataRegex and \
+혻 혻 혻 혻 rssi > $rssiThreshold
 ]
 :local advJson ""
 :local advCount 0
@@ -193,72 +193,72 @@ Every line that begins with a symbol `#` is instructional and it describes the p
 :local lastAdvTimestamp 0
 ## Remove semicolons from MAC/Bluetooth addresses
 :local minimizeMac do={
-В  В  :local minimized
-В  В  :local lastIdx ([:len $address] - 1)
-В  В  :for idx from=0 to=$lastIdx step=1 do={
-В  В  В  В  :local char [:pick $address $idx]
-В  В  В  В  :if ($char != ":") do={
-В  В  В  В  В  В  :set $minimized "$minimized$char"
-В  В  В  В  }
-В  В  }
-В  В  :return $minimized
+혻 혻 :local minimized
+혻 혻 :local lastIdx ([:len $address] - 1)
+혻 혻 :for idx from=0 to=$lastIdx step=1 do={
+혻 혻 혻 혻 :local char [:pick $address $idx]
+혻 혻 혻 혻 :if ($char != ":") do={
+혻 혻 혻 혻 혻 혻 :set $minimized "$minimized$char"
+혻 혻 혻 혻 }
+혻 혻 }
+혻 혻 :return $minimized
 }
 
 :foreach adv in=$advertisements do={
-В  В  :local address ($adv->"address")
-В  В  :local ts ($adv->"epoch")
-В  В  :local rssi ($adv->"rssi")
-В  В  :local ad ($adv->"data")
-В  В  :local obj "\
-В  В  В  В  {\
-В  В  В  В  В  В  \"id\":\"$[$minimizeMac address=$address]\",\
-В  В  В  В  В  В  \"ts\":$ts,\
-В  В  В  В  В  В  \"rssi\":$rssi,\
-В  В  В  В  В  В  \"ed\":{\
-В  В  В  В  В  В  В  В  \"ad\":\"$ad\"\
-В  В  В  В  В  В  }\
-В  В  В  В  }"
-В  В  :set $advCount ($advCount + 1)
-В  В  :set $lastAdvTimestamp $ts
-В  В  # Ensure that the last object is not terminated by a comma
-В  В  :set $advJson "$advJson$advSeparator$obj"
-В  В  :if ($advSeparator = "") do={
-В  В  В  В  :set $advSeparator ","
-В  В  }
+혻 혻 :local address ($adv->"address")
+혻 혻 :local ts ($adv->"epoch")
+혻 혻 :local rssi ($adv->"rssi")
+혻 혻 :local ad ($adv->"data")
+혻 혻 :local obj "\
+혻 혻 혻 혻 {\
+혻 혻 혻 혻 혻 혻 \"id\":\"$[$minimizeMac address=$address]\",\
+혻 혻 혻 혻 혻 혻 \"ts\":$ts,\
+혻 혻 혻 혻 혻 혻 \"rssi\":$rssi,\
+혻 혻 혻 혻 혻 혻 \"ed\":{\
+혻 혻 혻 혻 혻 혻 혻 혻 \"ad\":\"$ad\"\
+혻 혻 혻 혻 혻 혻 }\
+혻 혻 혻 혻 }"
+혻 혻 :set $advCount ($advCount + 1)
+혻 혻 :set $lastAdvTimestamp $ts
+혻 혻 # Ensure that the last object is not terminated by a comma
+혻 혻 :set $advJson "$advJson$advSeparator$obj"
+혻 혻 :if ($advSeparator = "") do={
+혻 혻 혻 혻 :set $advSeparator ","
+혻 혻 }
 }
 
 :if ($advCount > 0) do={
 
-В  В  :set $btOldestAdvertisementTimestamp $lastAdvTimestamp
+혻 혻 :set $btOldestAdvertisementTimestamp $lastAdvTimestamp
 
 }
 
 :put ("[*] Found $advCount new advertisements \
-В  В  (processing time: $[([/system clock get time] - $btProcessingStart)])")
+혻 혻 (processing time: $[([/system clock get time] - $btProcessingStart)])")
 
 #################################### MQTT #####################################
 :local message \
-В  В  "{\
-В  В  В  В  \"clientId\":\"$[/iot mqtt brokers get value-name=client-id \
-В  В  В  В  В  В  [/iot mqtt brokers find name=$broker]]\",\
-В  В  В  В  \"t\":0,\
-В  В  В  В  \"v\":1,\
-В  В  В  В  \"OldestAdvertisementTimestamp\":$btOldestAdvertisementTimestamp,\
-В  В  В  В  \"locs\":[{\
-В  В  В  В  В  В  \"id\":\"$[$minimizeMac address=$ifaceMac]\",\
-В  В  В  В  В  В  \"tags\":[$advJson],\
-В  В  В  В  В  В  \"ed\":{\
-В  В  В  В  В  В  В  В  \"model\":\"$model\",\
-В  В  В  В  В  В  В  В  \"sn\":\"$serialNumber\",\
-В  В  В  В  В  В  В  В  \"ros\":\"$rosVersion\",\
-В  В  В  В  В  В  В  В  \"cpu\":$cpuLoad,\
-В  В  В  В  В  В  В  В  \"umem\":$usedMemory,\
-В  В  В  В  В  В  В  В  \"fmem\":$freeMemory,\
-В  В  В  В  В  В  В  В  \"psu\":$supplyVoltage,\
-В  В  В  В  В  В  В  В  \"temp\":$boardTemp\
-В  В  В  В  В  В  }\
-В  В  В  В  }]\
-В  В  }"
+혻 혻 "{\
+혻 혻 혻 혻 \"clientId\":\"$[/iot mqtt brokers get value-name=client-id \
+혻 혻 혻 혻 혻 혻 [/iot mqtt brokers find name=$broker]]\",\
+혻 혻 혻 혻 \"t\":0,\
+혻 혻 혻 혻 \"v\":1,\
+혻 혻 혻 혻 \"OldestAdvertisementTimestamp\":$btOldestAdvertisementTimestamp,\
+혻 혻 혻 혻 \"locs\":[{\
+혻 혻 혻 혻 혻 혻 \"id\":\"$[$minimizeMac address=$ifaceMac]\",\
+혻 혻 혻 혻 혻 혻 \"tags\":[$advJson],\
+혻 혻 혻 혻 혻 혻 \"ed\":{\
+혻 혻 혻 혻 혻 혻 혻 혻 \"model\":\"$model\",\
+혻 혻 혻 혻 혻 혻 혻 혻 \"sn\":\"$serialNumber\",\
+혻 혻 혻 혻 혻 혻 혻 혻 \"ros\":\"$rosVersion\",\
+혻 혻 혻 혻 혻 혻 혻 혻 \"cpu\":$cpuLoad,\
+혻 혻 혻 혻 혻 혻 혻 혻 \"umem\":$usedMemory,\
+혻 혻 혻 혻 혻 혻 혻 혻 \"fmem\":$freeMemory,\
+혻 혻 혻 혻 혻 혻 혻 혻 \"psu\":$supplyVoltage,\
+혻 혻 혻 혻 혻 혻 혻 혻 \"temp\":$boardTemp\
+혻 혻 혻 혻 혻 혻 }\
+혻 혻 혻 혻 }]\
+혻 혻 }"
 :log info "$message";
 :put ("[*] Total message size: $[:len $message] bytes")
 :put ("[*] Sending message to MQTT broker...")
@@ -292,7 +292,7 @@ To run the script, you can use the command line:
 
 ### HTTPS post with a script
 
-Another protocol that can be used to post the data from the gateway to the cloud is - HTTPS. This can be achieved using the [fetch tool](/docs/system-information-and-utilities/fetch). Until 7.1beta6 RouterOS version, fetch did not have an option to select a client certificate for the authentication (meaning HTTPS posting with client certificate was not supported) and in 7.1beta6 a new feature was added that enables this setting/support. HTTPS post examples using CURL and Python (as well as other useful information) are shown in the [AWS HTTPS manual](https://docs.aws.amazon.com/iot/latest/developerguide/http.html).
+Another protocol that can be used to post the data from the gateway to the cloud is - HTTPS. This can be achieved using the [fetch tool](./docs/system-information-and-utilities/fetch/). Until 7.1beta6 RouterOS version, fetch did not have an option to select a client certificate for the authentication (meaning HTTPS posting with client certificate was not supported) and in 7.1beta6 a new feature was added that enables this setting/support. HTTPS post examples using CURL and Python (as well as other useful information) are shown in the [AWS HTTPS manual](https://docs.aws.amazon.com/iot/latest/developerguide/http.html).
 
 In order to post the data from the Bluetooth tag (in our example, TG-BT5-IN) to AWS, we will be using the script. Script example is shown below.
 
@@ -324,7 +324,7 @@ Every line that begins with a symbol `#` is instructional and it describes the p
 :local freeMemory [/system resource get free-memory]
 :local usedMemory ([/system resource get total-memory] - $freeMemory)
 :local rosVersion [/system package get value-name=version \
-В  В  [/system package find where name ~ "^routeros"]]
+혻 혻 [/system package find where name ~ "^routeros"]]
 :local model [/system routerboard get value-name=model]
 :local serialNumber [/system routerboard get value-name=serial-number]
 ## Health is a bit iffy since '/system health' does not have 'find' in ROS6
@@ -332,25 +332,25 @@ Every line that begins with a symbol `#` is instructional and it describes the p
 :local supplyVoltage 0
 :local boardTemp 0
 :foreach entry in=$health do={
-В  В  :if ($entry->"name" = "voltage") do={:set $supplyVoltage ($entry->"value")}
-В  В  :if ($entry->"name" = "board-temperature1") do={:set $boardTemp ($entry->"value")}
+혻 혻 :if ($entry->"name" = "voltage") do={:set $supplyVoltage ($entry->"value")}
+혻 혻 :if ($entry->"name" = "board-temperature1") do={:set $boardTemp ($entry->"value")}
 }
 
 ################################## Bluetooth ##################################
 :put ("[*] Gathering Bluetooth info...")
 :global btOldestAdvertisementTimestamp
 :if ([:typeof $btOldestAdvertisementTimestamp] = "nothing") do={
-В  В  # First time this script has been run since booting, need to initialize
-В  В  # persistent variables
-В  В  :set $btOldestAdvertisementTimestamp 0
+혻 혻 # First time this script has been run since booting, need to initialize
+혻 혻 # persistent variables
+혻 혻 :set $btOldestAdvertisementTimestamp 0
 }
 :local btProcessingStart [/system clock get time]
 :local advertisements [/iot bluetooth scanners advertisements print detail \
-В  В  as-value where \
-В  В  В  В  epoch > $btOldestAdvertisementTimestamp and \
-В  В  В  В  address ~ $addressRegex and \
-В  В  В  В  data ~ $advertisingDataRegex and \
-В  В  В  В  rssi > $rssiThreshold
+혻 혻 as-value where \
+혻 혻 혻 혻 epoch > $btOldestAdvertisementTimestamp and \
+혻 혻 혻 혻 address ~ $addressRegex and \
+혻 혻 혻 혻 data ~ $advertisingDataRegex and \
+혻 혻 혻 혻 rssi > $rssiThreshold
 ]
 :local advJson ""
 :local advCount 0
@@ -358,70 +358,70 @@ Every line that begins with a symbol `#` is instructional and it describes the p
 :local lastAdvTimestamp 0
 ## Remove semicolons from MAC/Bluetooth addresses
 :local minimizeMac do={
-В  В  :local minimized
-В  В  :local lastIdx ([:len $address] - 1)
-В  В  :for idx from=0 to=$lastIdx step=1 do={
-В  В  В  В  :local char [:pick $address $idx]
-В  В  В  В  :if ($char != ":") do={
-В  В  В  В  В  В  :set $minimized "$minimized$char"
-В  В  В  В  }
-В  В  }
-В  В  :return $minimized
+혻 혻 :local minimized
+혻 혻 :local lastIdx ([:len $address] - 1)
+혻 혻 :for idx from=0 to=$lastIdx step=1 do={
+혻 혻 혻 혻 :local char [:pick $address $idx]
+혻 혻 혻 혻 :if ($char != ":") do={
+혻 혻 혻 혻 혻 혻 :set $minimized "$minimized$char"
+혻 혻 혻 혻 }
+혻 혻 }
+혻 혻 :return $minimized
 }
 
 :foreach adv in=$advertisements do={
-В  В  :local address ($adv->"address")
-В  В  :local ts ($adv->"epoch")
-В  В  :local rssi ($adv->"rssi")
-В  В  :local ad ($adv->"data")
-В  В  :local obj "\
-В  В  В  В  {\
-В  В  В  В  В  В  \"id\":\"$[$minimizeMac address=$address]\",\
-В  В  В  В  В  В  \"ts\":$ts,\
-В  В  В  В  В  В  \"rssi\":$rssi,\
-В  В  В  В  В  В  \"ed\":{\
-В  В  В  В  В  В  В  В  \"ad\":\"$ad\"\
-В  В  В  В  В  В  }\
-В  В  В  В  }"
-В  В  :set $advCount ($advCount + 1)
-В  В  :set $lastAdvTimestamp $ts
-В  В  # Ensure that the last object is not terminated by a comma
-В  В  :set $advJson "$advJson$advSeparator$obj"
-В  В  :if ($advSeparator = "") do={
-В  В  В  В  :set $advSeparator ","
-В  В  }
+혻 혻 :local address ($adv->"address")
+혻 혻 :local ts ($adv->"epoch")
+혻 혻 :local rssi ($adv->"rssi")
+혻 혻 :local ad ($adv->"data")
+혻 혻 :local obj "\
+혻 혻 혻 혻 {\
+혻 혻 혻 혻 혻 혻 \"id\":\"$[$minimizeMac address=$address]\",\
+혻 혻 혻 혻 혻 혻 \"ts\":$ts,\
+혻 혻 혻 혻 혻 혻 \"rssi\":$rssi,\
+혻 혻 혻 혻 혻 혻 \"ed\":{\
+혻 혻 혻 혻 혻 혻 혻 혻 \"ad\":\"$ad\"\
+혻 혻 혻 혻 혻 혻 }\
+혻 혻 혻 혻 }"
+혻 혻 :set $advCount ($advCount + 1)
+혻 혻 :set $lastAdvTimestamp $ts
+혻 혻 # Ensure that the last object is not terminated by a comma
+혻 혻 :set $advJson "$advJson$advSeparator$obj"
+혻 혻 :if ($advSeparator = "") do={
+혻 혻 혻 혻 :set $advSeparator ","
+혻 혻 }
 }
 
 :if ($advCount > 0) do={
 
-В  В  :set $btOldestAdvertisementTimestamp $lastAdvTimestamp
+혻 혻 :set $btOldestAdvertisementTimestamp $lastAdvTimestamp
 
 }
 
 :put ("[*] Found $advCount new advertisements \
-В  В  (processing time: $[([/system clock get time] - $btProcessingStart)])")
+혻 혻 (processing time: $[([/system clock get time] - $btProcessingStart)])")
 
 #################################### MQTT #####################################
 :local message \
-В  В  "{\
-В  В  В  В  \"t\":0,\
-В  В  В  В  \"v\":1,\
-В  В  В  В  \"OldestAdvertisementTimestamp\":$btOldestAdvertisementTimestamp,\
-В  В  В  В  \"locs\":[{\
-В  В  В  В  В  В  \"id\":\"$[$minimizeMac address=$ifaceMac]\",\
-В  В  В  В  В  В  \"tags\":[$advJson],\
-В  В  В  В  В  В  \"ed\":{\
-В  В  В  В  В  В  В  В  \"model\":\"$model\",\
-В  В  В  В  В  В  В  В  \"sn\":\"$serialNumber\",\
-В  В  В  В  В  В  В  В  \"ros\":\"$rosVersion\",\
-В  В  В  В  В  В  В  В  \"cpu\":$cpuLoad,\
-В  В  В  В  В  В  В  В  \"umem\":$usedMemory,\
-В  В  В  В  В  В  В  В  \"fmem\":$freeMemory,\
-В  В  В  В  В  В  В  В  \"psu\":$supplyVoltage,\
-В  В  В  В  В  В  В  В  \"temp\":$boardTemp\
-В  В  В  В  В  В  }\
-В  В  В  В  }]\
-В  В  }"
+혻 혻 "{\
+혻 혻 혻 혻 \"t\":0,\
+혻 혻 혻 혻 \"v\":1,\
+혻 혻 혻 혻 \"OldestAdvertisementTimestamp\":$btOldestAdvertisementTimestamp,\
+혻 혻 혻 혻 \"locs\":[{\
+혻 혻 혻 혻 혻 혻 \"id\":\"$[$minimizeMac address=$ifaceMac]\",\
+혻 혻 혻 혻 혻 혻 \"tags\":[$advJson],\
+혻 혻 혻 혻 혻 혻 \"ed\":{\
+혻 혻 혻 혻 혻 혻 혻 혻 \"model\":\"$model\",\
+혻 혻 혻 혻 혻 혻 혻 혻 \"sn\":\"$serialNumber\",\
+혻 혻 혻 혻 혻 혻 혻 혻 \"ros\":\"$rosVersion\",\
+혻 혻 혻 혻 혻 혻 혻 혻 \"cpu\":$cpuLoad,\
+혻 혻 혻 혻 혻 혻 혻 혻 \"umem\":$usedMemory,\
+혻 혻 혻 혻 혻 혻 혻 혻 \"fmem\":$freeMemory,\
+혻 혻 혻 혻 혻 혻 혻 혻 \"psu\":$supplyVoltage,\
+혻 혻 혻 혻 혻 혻 혻 혻 \"temp\":$boardTemp\
+혻 혻 혻 혻 혻 혻 }\
+혻 혻 혻 혻 }]\
+혻 혻 }"
 :log info "$message";
 :put ("[*] Total message size: $[:len $message] bytes")
 /tool fetch certificate=f79dda4ec5-certificate.pem.crt.txt_0 http-method=post output=user http-header-field="Content-Type:application/json" http-data=$message url="https://xxxxx.iot.us-east-2.amazonaws.com:8443/topics/my/test/topic"
