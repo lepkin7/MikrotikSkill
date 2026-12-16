@@ -1091,7 +1091,7 @@ Dit apparaat accepteert invoer van een 24V DC-voedingsadapter, die wordt gelever
 - Dit is een Klasse A-product. In een huiselijke omgeving kan dit product radio-interferentie veroorzaken, in welk geval de gebruiker mogelijk passende maatregelen dient te nemen.
 - Scheid het apparaat van het huisvuil en gooi het op een veilige manier weg, bijvoorbeeld op de daarvoor bestemde plaatsen, om vervuiling van het milieu te voorkomen. Maak u vertrouwd met de procedures voor het correct transporteren van de apparatuur naar aangewezen inzamelpunten in uw omgeving.
 
-**Blootstelling aan radiofrequente straling:** deze MikroTik-apparatuur voldoet aan de FCC-, IC- en EU-limieten voor blootstelling aan straling die zijn vastgelegd voor een ongecontroleerde omgeving. Dit MikroTik-apparaat moet worden geïnstalleerd en bediend op niet meer dan 38 centimeter van uw lichaam, beroepsgebruiker of het grote publiek.
+**Blootstelling aan radiofrequente straling:** deze MikroTik-apparatuur voldoet aan de FCC-, IC- en EU-limieten voor blootstelling aan straling die zijn vastgelegd voor een ongecontroleerde omgeving. Dit MikroTik-apparaat moet worden geïnstalleerd en bediend op meer dan 38 centimeter van uw lichaam, beroepsgebruiker of het grote publiek.
 
 Fabrikant: Mikrotikls SIA, Unijas iela 2, Riga, Letland, LV1039.
 

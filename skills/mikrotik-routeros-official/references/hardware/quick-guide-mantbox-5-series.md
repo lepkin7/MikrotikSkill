@@ -991,7 +991,7 @@ Afhankelijk van de gebruikte antenne, moet u de versterking instellen en de inst
 - Het stopcontact moet dichtbij de apparatuur worden geïnstalleerd en gemakkelijk toegankelijk zijn.
 - Om vervuiling van het milieu te voorkomen, moet u het apparaat scheiden van het huishoudelijk afval en het op een veilige manier weggooien, bijvoorbeeld op de daarvoor bestemde plaatsen. Zorg ervoor dat u bekend bent met de procedures voor het correct transporteren van de apparatuur naar de aangewezen inzamelpunten bij u in de buurt.
 
-**Blootstelling aan radiofrequente straling:** deze MikroTik-apparatuur voldoet aan de EU-limieten voor blootstelling aan straling die zijn vastgelegd voor een ongecontroleerde omgeving. Dit MikroTik-apparaat moet worden geïnstalleerd en bediend op niet meer dan 35 centimeter van uw lichaam, beroepsgebruiker of het grote publiek.
+**Blootstelling aan radiofrequente straling:** deze MikroTik-apparatuur voldoet aan de EU-limieten voor blootstelling aan straling die zijn vastgelegd voor een ongecontroleerde omgeving. Dit MikroTik-apparaat moet worden geïnstalleerd en bediend op meer dan 35 centimeter van uw lichaam, beroepsgebruiker of het grote publiek.
 
 Fabrikant: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
 

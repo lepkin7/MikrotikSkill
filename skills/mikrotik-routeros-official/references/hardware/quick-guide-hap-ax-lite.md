@@ -982,7 +982,7 @@ Deze snelgids behandelt het model: L41G-2axD.
 - Mocht er een apparaatstoring optreden, koppel deze dan los van de stroomvoorziening. De snelste manier om dit te doen is door de voedingsadapter uit het stopcontact te halen.
 - De adapter moet dichtbij de apparatuur worden geïnstalleerd en moet gemakkelijk toegankelijk zijn.
 
-**Blootstelling aan radiofrequente straling:** deze MikroTik-apparatuur voldoet aan de EU-limieten voor blootstelling aan straling die zijn vastgelegd voor een ongecontroleerde omgeving. Dit MikroTik-apparaat moet worden geïnstalleerd en bediend op niet meer dan 20 centimeter van uw lichaam, beroepsgebruiker of het grote publiek.
+**Blootstelling aan radiofrequente straling:** deze MikroTik-apparatuur voldoet aan de EU-limieten voor blootstelling aan straling die zijn vastgelegd voor een ongecontroleerde omgeving. Dit MikroTik-apparaat moet worden geïnstalleerd en bediend op meer dan 20 centimeter van uw lichaam, beroepsgebruiker of het grote publiek.
 
 Fabrikant: Mikrotikls SIA, Unijas 2, Riga, Letland, LV1039.
 
