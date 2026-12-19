@@ -1,5 +1,5 @@
 {
-  "index_sha256": "9812d1eff6b6897962d96aa8e8650d9d72a86b1002e78db19b0131f16f7762be",
+  "index_sha256": "56e21b8c36a18f59f1129783f8e9e7988f4d6dfb2acc977294b8f0ca47f31b2c",
   "pages": {
     "https://manual.mikrotik.com/docs/introduction.md": {
       "title": "Introduction",
@@ -1037,7 +1037,7 @@
       "title": "Quality of Service",
       "markdown_url": "https://manual.mikrotik.com/docs/bridging-and-switching/quality-of-service.md",
       "path": "docs/bridging-and-switching/quality-of-service.md",
-      "sha256": "2a5bc6b77db7aba4b7b1d79af0a7fc37246c0e0e87f54c8c2b97c5093a5c49ed"
+      "sha256": "6a58bfc74d04494534f7b0ac866beed0a8dc8967495374f887a0831c4647a14d"
     },
     "https://manual.mikrotik.com/docs/bridging-and-switching/macsec.md": {
       "title": "MACsec",
@@ -8291,7 +8291,7 @@
       "title": "/system/shutdown",
       "markdown_url": "https://manual.mikrotik.com/docs/cli-reference/system/shutdown.md",
       "path": "docs/cli-reference/system/shutdown.md",
-      "sha256": "e4c2467635d7cd3dfd59b4b9a3e706688003c53ab28690b247355e19ea02ce60"
+      "sha256": "b0dddfba2699997fd0dd46b281cb7822d161acd63e8ea6758b494c305a93b633"
     },
     "https://manual.mikrotik.com/docs/cli-reference/system/ssh-exec.md": {
       "title": "/system/ssh-exec",

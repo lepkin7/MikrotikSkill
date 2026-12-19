@@ -1,9 +1,9 @@
 # MikroTik RouterOS Official Manual — Sync Manifest
 
 Source: https://manual.mikrotik.com/llms.txt
-Index SHA-256: `9812d1eff6b6897962d96aa8e8650d9d72a86b1002e78db19b0131f16f7762be`
+Index SHA-256: `56e21b8c36a18f59f1129783f8e9e7988f4d6dfb2acc977294b8f0ca47f31b2c`
 Pages in current index: 1913
-Pages changed/written: 103
+Pages changed/written: 2
 Pages removed: 0
 Pages failed: 0
 
@@ -21,7 +21,7 @@ Pages failed: 0
 - [MACsec](docs/bridging-and-switching/macsec.md) `88253cd48583`
 - [MACVLAN](docs/bridging-and-switching/macvlan.md) `885208af1c20`
 - [Marvell Prestera switch chip features](docs/bridging-and-switching/marvell-prestera-switch-chip-features.md) `e3479d1e13ea`
-- [Quality of Service](docs/bridging-and-switching/quality-of-service.md) `2a5bc6b77db7`
+- [Quality of Service](docs/bridging-and-switching/quality-of-service.md) `6a58bfc74d04`
 - [Switch Chip Features](docs/bridging-and-switching/switch-chip-features.md) `a5fe99af7041`
 - [Introduction to SwitchOS (SwOS)](docs/bridging-and-switching/swos.md) `bd048884231e`
 - [CRS3xx and CSS3xx Series Manual](docs/bridging-and-switching/swos/crs3.md) `581fad6f6a17`
@@ -1028,7 +1028,7 @@ Pages failed: 0
 - [/system/script/environment](docs/cli-reference/system/script/environment.md) `da6c23e2cdf4`
 - [/system/script/job](docs/cli-reference/system/script/job.md) `631100894afa`
 - [/system/serial-terminal](docs/cli-reference/system/serial-terminal.md) `78c7e667a04e`
-- [/system/shutdown](docs/cli-reference/system/shutdown.md) `e4c2467635d7`
+- [/system/shutdown](docs/cli-reference/system/shutdown.md) `b0dddfba2699`
 - [/system/ssh-exec](docs/cli-reference/system/ssh-exec.md) `c4d32f9df31b`
 - [/system/ssh](docs/cli-reference/system/ssh.md) `cee88e4ae6e2`
 - [/system/sup-output](docs/cli-reference/system/sup-output.md) `6ba274d76a5f`
