@@ -1619,4 +1619,4 @@ RBSXTG-5HPacD-SA PoE In Ethernet Port (12-57 V DC) RBSXTG-5HPnD-SA PoE In Ethern
 IP54
 -40°..+70°C
 
-\#92951
+\#92951 \#93334

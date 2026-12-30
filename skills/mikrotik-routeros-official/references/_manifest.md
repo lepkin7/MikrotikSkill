@@ -3,8 +3,8 @@
 Source: https://manual.mikrotik.com/llms.txt
 Index SHA-256: `b3a105ffac69e14604f9c66b35046f7866bcd0bb2d048de3e9ef7218db6006ee`
 Pages in current index: 1915
-Pages changed/written: 140
-Pages removed: 2
+Pages changed/written: 1
+Pages removed: 0
 Pages failed: 0
 
 - [AAA and User Management](docs/authentication-authorization-accounting.md) `9a616de85049`
@@ -1763,7 +1763,7 @@ Pages failed: 0
 - [Quick Guide - G1 CSS106 series](hardware/quick-guide-g1-css106-series.md) `7df52515595e`
 - [Quick Guide G1-d](hardware/quick-guide-g1-d.md) `f01bf861e56a`
 - [Quick Guide - G1 M series](hardware/quick-guide-g1-m-series.md) `9e721ecc7c51`
-- [Quick Guide G10a](hardware/quick-guide-g10a.md) `7c6abe4fc1c4`
+- [Quick Guide G10a](hardware/quick-guide-g10a.md) `a65e5a9e3f63`
 - [Quick Guide G10b](hardware/quick-guide-g10b.md) `03ee58ea9cb3`
 - [Quick Guide G11](hardware/quick-guide-g11.md) `808b796a9c27`
 - [Quick Guide G12-a](hardware/quick-guide-g12-a.md) `4ad363401b74`
@@ -1922,8 +1922,3 @@ Pages failed: 0
 - [Wireless Wire Dish](hardware/wireless-wire-dish.md) `dbd1f8210d8f`
 - [Woobm-USB](hardware/woobm-usb.md) `403010658d72`
 - [wsAP ac lite](hardware/wsap-ac-lite.md) `10572a693ff7`
-
-## Removed pages
-
-- `docs/wireless/w60g/fail-over-ptp-gui-example.md`
-- `docs/wireless/w60g/ptp-gui-example.md`
